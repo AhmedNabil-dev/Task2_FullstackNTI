@@ -1,0 +1,17 @@
+<svg viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg">
+  <rect width="500" height="500" fill="#141416"/>
+  <circle cx="250" cy="200" r="180" fill="#1C1C1F"/>
+  <g stroke="#E8A33D" stroke-width="3" opacity="0.6">
+    <line x1="40" y1="180" x2="120" y2="176"/>
+    <line x1="40" y1="200" x2="130" y2="196"/>
+    <line x1="380" y1="180" x2="460" y2="176"/>
+    <line x1="370" y1="200" x2="460" y2="196"/>
+  </g>
+  <g transform="translate(90,250)">
+    <path d="M0,50 C4,26 60,10 150,8 C240,10 296,26 300,50 L300,66 C300,74 293,80 285,80 L270,80 C270,92 260,102 248,102 C236,102 226,92 226,80 L74,80 C74,92 64,102 52,102 C40,102 30,92 30,80 L14,80 C6,80 0,74 0,66 Z"
+          fill="#0A0A0B" stroke="#D62828" stroke-width="3"/>
+    <circle cx="52" cy="80" r="18" fill="#141416" stroke="#8C8C92" stroke-width="3"/>
+    <circle cx="248" cy="80" r="18" fill="#141416" stroke="#8C8C92" stroke-width="3"/>
+  </g>
+  <text x="250" y="460" text-anchor="middle" fill="#8C8C92" font-family="monospace" font-size="14" letter-spacing="2">SUPERCARS &amp; HYPERCARS</text>
+</svg>

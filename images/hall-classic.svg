@@ -1,0 +1,12 @@
+<svg viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg">
+  <rect width="500" height="500" fill="#141416"/>
+  <circle cx="250" cy="200" r="180" fill="#1C1C1F"/>
+  <g transform="translate(100,230)">
+    <path d="M0,70 C6,44 40,28 90,26 L120,6 C140,-6 175,-6 195,4 L228,26 C270,28 300,40 306,66 L306,84 C306,92 300,98 292,98 L280,98 C280,110 270,120 258,120 C246,120 236,110 236,98 L96,98 C96,110 86,120 74,120 C62,120 52,110 52,98 L28,98 C18,98 10,92 6,80 Z"
+          fill="#0A0A0B" stroke="#D62828" stroke-width="3"/>
+    <circle cx="74" cy="98" r="20" fill="#141416" stroke="#8C8C92" stroke-width="3"/>
+    <circle cx="258" cy="98" r="20" fill="#141416" stroke="#8C8C92" stroke-width="3"/>
+    <rect x="150" y="10" width="30" height="18" rx="4" fill="#D62828" opacity="0.7"/>
+  </g>
+  <text x="250" y="460" text-anchor="middle" fill="#8C8C92" font-family="monospace" font-size="14" letter-spacing="2">CLASSIC &amp; VINTAGE</text>
+</svg>

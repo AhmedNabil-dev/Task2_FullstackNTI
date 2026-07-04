@@ -1,0 +1,12 @@
+<svg viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg">
+  <rect width="500" height="500" fill="#141416"/>
+  <circle cx="250" cy="200" r="180" fill="#1C1C1F"/>
+  <g transform="translate(85,235)">
+    <path d="M0,60 C6,36 50,20 110,18 L140,-2 C160,-14 200,-14 222,-4 L258,18 C320,20 320,20 330,52 L330,72 C330,82 322,88 312,88 L296,88 C296,102 284,114 270,114 C256,114 244,102 244,88 L86,88 C86,102 74,114 60,114 C46,114 34,102 34,88 L14,88 C6,88 0,80 0,70 Z"
+          fill="#0A0A0B" stroke="#E8A33D" stroke-width="3"/>
+    <rect x="0" y="66" width="330" height="10" fill="#D62828"/>
+    <circle cx="60" cy="88" r="24" fill="#141416" stroke="#8C8C92" stroke-width="4"/>
+    <circle cx="270" cy="88" r="24" fill="#141416" stroke="#8C8C92" stroke-width="4"/>
+  </g>
+  <text x="250" y="460" text-anchor="middle" fill="#8C8C92" font-family="monospace" font-size="14" letter-spacing="2">CUSTOM &amp; MODIFIED</text>
+</svg>

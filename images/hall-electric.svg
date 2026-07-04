@@ -1,0 +1,12 @@
+<svg viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg">
+  <rect width="500" height="500" fill="#141416"/>
+  <circle cx="250" cy="200" r="180" fill="#1C1C1F"/>
+  <g transform="translate(100,240)">
+    <path d="M0,55 C6,32 44,18 100,16 L128,-2 C146,-12 180,-12 200,-2 L232,16 C288,18 300,30 306,52 L306,70 C306,78 300,84 292,84 L280,84 C280,96 270,106 258,106 C246,106 236,96 236,84 L86,84 C86,96 76,106 64,106 C52,106 42,96 42,84 L20,84 C10,84 4,78 2,68 Z"
+          fill="#0A0A0B" stroke="#8C8C92" stroke-width="3"/>
+    <circle cx="64" cy="84" r="20" fill="#141416" stroke="#8C8C92" stroke-width="3"/>
+    <circle cx="258" cy="84" r="20" fill="#141416" stroke="#8C8C92" stroke-width="3"/>
+  </g>
+  <polygon points="260,120 220,220 250,220 210,320 300,200 260,200" fill="#E8A33D"/>
+  <text x="250" y="460" text-anchor="middle" fill="#8C8C92" font-family="monospace" font-size="14" letter-spacing="2">ELECTRIC FRONTIER</text>
+</svg>

@@ -1,0 +1,40 @@
+<svg viewBox="0 0 1600 900" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="spot" cx="50%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#2a2a2e"/>
+      <stop offset="100%" stop-color="#0a0a0b"/>
+    </radialGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#141416"/>
+      <stop offset="100%" stop-color="#0a0a0b"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E8A33D" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#E8A33D" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#spot)"/>
+  <rect y="620" width="1600" height="280" fill="url(#floor)"/>
+  <!-- perspective floor grid -->
+  <g stroke="#2A2A2E" stroke-width="2">
+    <line x1="0" y1="700" x2="1600" y2="700"/>
+    <line x1="0" y1="760" x2="1600" y2="760"/>
+    <line x1="0" y1="830" x2="1600" y2="830"/>
+    <line x1="800" y1="620" x2="200" y2="900"/>
+    <line x1="800" y1="620" x2="500" y2="900"/>
+    <line x1="800" y1="620" x2="800" y2="900"/>
+    <line x1="800" y1="620" x2="1100" y2="900"/>
+    <line x1="800" y1="620" x2="1400" y2="900"/>
+  </g>
+  <!-- spotlight beams -->
+  <polygon points="600,0 900,0 1050,650 450,650" fill="url(#beam)"/>
+  <polygon points="1150,0 1350,0 1500,500 1000,500" fill="url(#beam)" opacity="0.6"/>
+  <!-- car silhouette -->
+  <g transform="translate(430,520)">
+    <path d="M0,110 C10,70 60,45 130,40 L180,10 C210,-6 260,-8 300,4 L360,40 C420,45 470,65 480,105 L480,130 C480,142 470,150 458,150 L440,150 C440,168 424,182 406,182 C388,182 372,168 372,150 L140,150 C140,168 124,182 106,182 C88,182 72,168 72,150 L40,150 C24,150 12,140 8,126 Z"
+          fill="#1C1C1F" stroke="#D62828" stroke-width="3"/>
+    <circle cx="106" cy="150" r="30" fill="#0A0A0B" stroke="#8C8C92" stroke-width="4"/>
+    <circle cx="406" cy="150" r="30" fill="#0A0A0B" stroke="#8C8C92" stroke-width="4"/>
+    <path d="M195,15 L270,12 L300,40 L165,42 Z" fill="#0A0A0B" opacity="0.5"/>
+  </g>
+</svg>
